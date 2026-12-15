@@ -5,6 +5,33 @@ shared context about the repositories you index in [Graphify](https://graphify.c
 search indexed code, trace callers and dependencies, check change impact, and
 recall team Memory through Graphify's hosted MCP server.
 
+## Install
+
+Graphify is a partner plugin in the
+[Antigravity Marketplace](https://antigravity.google/docs/marketplace/)
+(`antigravity-plugins-partners`). See the
+[Graphify for Antigravity docs](https://docs.graphify.com/integrations/antigravity).
+
+In the Antigravity app, open Customizations, then Marketplace, select the
+Graphify card, and select Add.
+
+From a terminal:
+
+```bash
+agy plugin install graphify@antigravity-plugins-partners
+```
+
+Inside an Antigravity CLI session, run
+`/plugin install graphify@antigravity-plugins-partners`.
+
+You can also install the same plugin from this repository:
+
+```bash
+agy plugin install https://github.com/Graphify-Labs/graphify-antigravity
+```
+
+Use one install or the other.
+
 The open-source Graphify CLI is a separate local tool:
 [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (PyPI:
 `graphifyy`, Apache 2.0).
@@ -23,10 +50,7 @@ dependency.
 
 1. Sign in to [Graphify](https://app.graphify.com), connect a repository you are
    authorized to use, and wait for indexing to finish.
-2. Install the plugin from the CLI with
-   `agy plugin install https://github.com/Graphify-Labs/graphify-antigravity`.
-   Once the Antigravity Marketplace listing is live, you can also install it
-   from Customizations in the Antigravity app.
+2. Install the plugin from the Antigravity Marketplace. See [Install](#install).
 3. When the Graphify MCP server first connects, Antigravity opens the Graphify
    sign-in in your browser. Approve access and return to Antigravity. No API key
    or client secret is included in this plugin.

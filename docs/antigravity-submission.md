@@ -1,8 +1,9 @@
 # Antigravity Marketplace submission
 
 Prepared on 2026-11-25 for Graphify 1.0.0, following Google's
-[Build plugins](https://antigravity.google/docs/build-plugins/) guide. This is
-submission preparation, not a claim of an existing listing.
+[Build plugins](https://antigravity.google/docs/build-plugins/) guide. Graphify
+is now a partner plugin in the Antigravity Marketplace
+(`antigravity-plugins-partners`).
 
 ## Package
 
@@ -47,4 +48,4 @@ registration with the Marketplace callback returned 201 on 2026-11-25.
 
 - A live agent session in Antigravity, the browser sign-in, and tool calls.
   These need an Antigravity Google sign-in and a Graphify account.
-- Installing from the Marketplace, which needs the listing.
+- Installing from the Marketplace.
